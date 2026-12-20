@@ -863,14 +863,14 @@ CUDA_VERSIONS = {
         'centos_available': ['7'],
     },
     '13.5': {
-        'version_name': '13.5',
-        'cudnn': '9',
+        'version_name': '13.5.1',
+        'cudnn': '',
         'ubuntu_available': ['22.04'],
         'centos_available': ['7'],
     },
     '13.4': {
-        'version_name': '13.4',
-        'cudnn': '9',
+        'version_name': '13.4.3',
+        'cudnn': '',
         'ubuntu_available': ['22.04'],
         'centos_available': ['7'],
     },
