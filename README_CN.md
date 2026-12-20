@@ -47,6 +47,13 @@ docker run -it --rm \
 ## 镜像列表
 
 <!-- Pytorch versions -->
+[pytorch2.16.0]: https://img.shields.io/badge/Pytorch-2.16.0-orange?logo=pytorch
+[pytorch2.15.0]: https://img.shields.io/badge/Pytorch-2.15.0-orange?logo=pytorch
+[pytorch2.14.1]: https://img.shields.io/badge/Pytorch-2.14.1-orange?logo=pytorch
+[pytorch2.14.0]: https://img.shields.io/badge/Pytorch-2.14.0-orange?logo=pytorch
+[pytorch2.13.0]: https://img.shields.io/badge/Pytorch-2.13.0-orange?logo=pytorch
+[pytorch2.12.1]: https://img.shields.io/badge/Pytorch-2.12.1-orange?logo=pytorch
+[pytorch2.12.0]: https://img.shields.io/badge/Pytorch-2.12.0-orange?logo=pytorch
 [pytorch2.11.0]: https://img.shields.io/badge/Pytorch-2.11.0-orange?logo=pytorch
 [pytorch2.10.0]: https://img.shields.io/badge/Pytorch-2.10.0-orange?logo=pytorch
 [pytorch2.9.1]: https://img.shields.io/badge/Pytorch-2.9.1-orange?logo=pytorch
@@ -90,6 +97,10 @@ docker run -it --rm \
 [pytorch1.2.0]: https://img.shields.io/badge/Pytorch-1.2.0-orange?logo=pytorch
 
 <!-- Python versions -->
+[python3.15.3]: https://img.shields.io/badge/Python-3.15.3-blue?logo=python
+[python3.14.11]: https://img.shields.io/badge/Python-3.14.11-blue?logo=python
+[python3.13.18]: https://img.shields.io/badge/Python-3.13.18-blue?logo=python
+[python3.12.16]: https://img.shields.io/badge/Python-3.12.16-blue?logo=python
 [python3.14.4]: https://img.shields.io/badge/Python-3.14.4-blue?logo=python
 [python3.13.13]: https://img.shields.io/badge/Python-3.13.13-blue?logo=python
 [python3.14.0]: https://img.shields.io/badge/Python-3.14.0-blue?logo=python
@@ -121,6 +132,10 @@ docker run -it --rm \
 [centOS8]: https://img.shields.io/badge/CentOS-8-blue?logo=centos
 
 <!-- CUDA versions -->
+[cuda13.5]: https://img.shields.io/badge/CUDA-13.5-green?logo=nvidia
+[cuda13.5-devel]: https://img.shields.io/badge/CUDA-13.5--devel-green?logo=nvidia
+[cuda13.4]: https://img.shields.io/badge/CUDA-13.4-green?logo=nvidia
+[cuda13.4-devel]: https://img.shields.io/badge/CUDA-13.4--devel-green?logo=nvidia
 [cuda13.0-devel]: https://img.shields.io/badge/CUDA-13.0--devel-green?logo=nvidia
 [cuda13.0]: https://img.shields.io/badge/CUDA-13.0-green?logo=nvidia
 [cuda12.8]: https://img.shields.io/badge/CUDA-12.8-green?logo=nvidia
@@ -150,6 +165,161 @@ docker run -it --rm \
 [cuda10.0]: https://img.shields.io/badge/CUDA-10.0-green?logo=nvidia
 [cuda10.0-devel]: https://img.shields.io/badge/CUDA-10.0--devel-green?logo=nvidia
 [cpu]: https://img.shields.io/badge/CPU-amd64-lightgray
+
+
+### 2.16.0
+<details>
+
+| Image | Pull Command |
+| -------------| -------------|
+| ![pytorch2.16.0] ![python3.15.3] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.15.3-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.15.3-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.15.3] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.15.3-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.15.3-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.15.3] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.15.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.15.3-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.14.11] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.14.11-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.14.11-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.14.11] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.14.11-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.14.11-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.13.18] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.13.18-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.13.18-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.13.18] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.13.18-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.13.18-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.12.16] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.12.16-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.12.16-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.12.16] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.12.16-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.12.16-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.16.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.16.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.16.0-py3.12.16-ubuntu22.04` |
+
+</details>
+
+### 2.15.0
+<details>
+
+| Image | Pull Command |
+| -------------| -------------|
+| ![pytorch2.15.0] ![python3.15.3] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.15.3-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.15.3-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.15.3] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.15.3-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.15.3-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.15.3] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.15.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.15.3-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.14.11] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.14.11-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.14.11-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.14.11] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.14.11-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.14.11-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.13.18] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.13.18-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.13.18-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.13.18] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.13.18-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.13.18-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.12.16] ![cuda13.4] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.12.16-cuda13.4.3-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.12.16-cuda13.4.3-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.12.16] ![cuda13.4-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.12.16-cuda13.4.3-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.12.16-cuda13.4.3-devel-ubuntu22.04` |
+| ![pytorch2.15.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.15.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.15.0-py3.12.16-ubuntu22.04` |
+
+</details>
+
+### 2.14.0 & 2.14.1
+<details>
+
+| Image | Pull Command |
+| -------------| -------------|
+| ![pytorch2.14.1] ![python3.14.11] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.14.11] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.14.11] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.14.11] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.14.11-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.13.18-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-ubuntu22.04` |
+| ![pytorch2.14.1] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.1-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.1-py3.12.16-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-ubuntu22.04` |
+| ![pytorch2.14.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.14.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.14.0-py3.12.16-ubuntu22.04` |
+
+</details>
+
+### 2.13.0
+<details>
+
+| Image | Pull Command |
+| -------------| -------------|
+| ![pytorch2.13.0] ![python3.14.11] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.14.11] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.14.11] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.14.11] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-ubuntu22.04` |
+| ![pytorch2.13.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.13.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.13.0-py3.12.16-ubuntu22.04` |
+
+</details>
+
+### 2.12.0 & 2.12.1
+<details>
+
+| Image | Pull Command |
+| -------------| -------------|
+| ![pytorch2.12.1] ![python3.14.11] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.14.11] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.14.11] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.14.11] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.14.11-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.13.18-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-ubuntu22.04` |
+| ![pytorch2.12.1] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.1-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.1-py3.12.16-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.14.11] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.14.11-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.14.11-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.13.18] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.13.18-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.13.18-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cuda13.0] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-cuda13.0.2-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-cuda13.0.2-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cuda13.0-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-cuda13.0.2-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cuda12.6] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-cuda12.6.0-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-cuda12.6.0-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cuda12.6-devel] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-cuda12.6.0-devel-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-ubuntu22.04` |
+| ![pytorch2.12.0] ![python3.12.16] ![cpu] ![ubuntu22.04] [![](https://img.shields.io/docker/image-size/spxiong/pytorch/2.12.0-py3.12.16-ubuntu22.04)][DockerHub] | `docker pull spxiong/pytorch:2.12.0-py3.12.16-ubuntu22.04` |
+
+</details>
 
 
 ### 2.11.0
