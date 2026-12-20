@@ -14,6 +14,101 @@ from argparse import ArgumentParser
 # torchvision version, torchaudio version, and torch version should be matched.
 
 PYTORCH_VERSIONS = {
+        '2.16.0': {
+        # cu135 仅发布了 torch。另两个包沿用 cu134，请分别使用各自的标签。
+        '13.5': [
+            '2.16.0', 'cu135', '0.29.2', 'cu134', '2.11.1', 'cu134',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.4': [
+            '2.16.0', 'cu134', '0.29.2', 'cu134', '2.11.1', 'cu134',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.16.0', 'cpu', '0.29.2', 'cpu', '2.11.1', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.15.0': {
+        '13.4': [
+            '2.15.0', 'cu134', '0.29.2', 'cu134', '2.11.1', 'cu134',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.15.0', 'cpu', '0.29.2', 'cpu', '2.11.1', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.14.1': {
+        '12.6': [
+            '2.14.1', 'cu126', '0.29.1', 'cu126', '2.11.0', 'cu126',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.0': [
+            '2.14.1', 'cu130', '0.29.1', 'cu130', '2.11.0', 'cu130',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.14.1', 'cpu', '0.29.1', 'cpu', '2.11.0', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.14.0': {
+        '12.6': [
+            '2.14.0', 'cu126', '0.29.0', 'cu126', '2.11.0', 'cu126',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.0': [
+            '2.14.0', 'cu130', '0.29.0', 'cu130', '2.11.0', 'cu130',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.14.0', 'cpu', '0.29.0', 'cpu', '2.11.0', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.13.0': {
+        '12.6': [
+            '2.13.0', 'cu126', '0.28.0', 'cu126', '2.11.0', 'cu126',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.0': [
+            '2.13.0', 'cu130', '0.28.0', 'cu130', '2.11.0', 'cu130',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.13.0', 'cpu', '0.28.0', 'cpu', '2.11.0', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.12.1': {
+        '12.6': [
+            '2.12.1', 'cu126', '0.27.1', 'cu126', '2.11.0', 'cu126',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.0': [
+            '2.12.1', 'cu130', '0.27.1', 'cu130', '2.11.0', 'cu130',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.12.1', 'cpu', '0.27.1', 'cpu', '2.11.0', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
+    '2.12.0': {
+        '12.6': [
+            '2.12.0', 'cu126', '0.27.0', 'cu126', '2.11.0', 'cu126',
+            'https://download.pytorch.org/whl/',
+        ],
+        '13.0': [
+            '2.12.0', 'cu130', '0.27.0', 'cu130', '2.11.0', 'cu130',
+            'https://download.pytorch.org/whl/',
+        ],
+        'cpu': [
+            '2.12.0', 'cpu', '0.27.0', 'cpu', '2.11.0', 'cpu',
+            'https://download.pytorch.org/whl/',
+        ],
+    },
     '2.11.0': {
         'cpu': [
             '2.11.0', 'cpu', '0.26.0', 'cpu', '2.11.0', 'cpu',
@@ -764,6 +859,18 @@ CUDA_VERSIONS = {
     '13.0': {
         'version_name': '13.0.2',
         'cudnn': '',
+        'ubuntu_available': ['22.04'],
+        'centos_available': ['7'],
+    },
+    '13.5': {
+        'version_name': '13.5',
+        'cudnn': '9',
+        'ubuntu_available': ['22.04'],
+        'centos_available': ['7'],
+    },
+    '13.4': {
+        'version_name': '13.4',
+        'cudnn': '9',
         'ubuntu_available': ['22.04'],
         'centos_available': ['7'],
     },
